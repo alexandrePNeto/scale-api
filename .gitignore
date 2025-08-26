@@ -1,0 +1,21 @@
+# Arquivos de ambiente
+.env
+.env.local
+
+# Dependências do Back-end
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dependências do Front-end
+node_modules/
+npm-debug.log
+
+# Arquivos de build
+dist/
+build/
+
+# Configurações do editor
+.vscode/
+.idea/
